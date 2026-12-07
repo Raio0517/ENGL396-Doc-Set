@@ -5,7 +5,7 @@
 ## Table of Contents
 - [Motivation](#motivation)
 - [Audience](#audience)
-- [Getting Started](#core-features)
+- [Core Features](#core-features)
 - [Requirements](#requirements)
 
 ## Motivation
