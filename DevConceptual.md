@@ -22,7 +22,17 @@ The server is only responsible for holding the APIs and sending AI requests.
 
 
 ## Core Features
-
+| Feature      | Function     | File Location(s)     |
+|-----------|----------|----------|
+| **Network Map**      | Displays user’s connections and edges. Grouped by tags & categories.     | `graph/RingMap.tsx`,<br> `graph/layout.tsx`,<br> `graph/PersonNode.tsx`     |
+| **List View**      | An accessible table alternative to the map.      | `components/ListView.tsx`     |
+| **Person Details**      | Adds a person, edits details, notes, tags, categories, reminders, and todos.     | `components/QuickAdd.tsx`     |
+| **Import Business Card**     | Reads a business card and quickly adds that person to the network map.     | `components/PersonCard.tsx`     |
+| **Import CSV Data**      | Reads any provided csv and maps the data to the network map / list view.     | `components/AgentBar.tsx`,<br> `lib/exactMatch.ts`,<br> `lib/networkEdits.ts`     |
+| **Agent Queries**      | Answers questions, highlights people on the map, and suggests edits via a Gemini agent.     | `components/AgentBar.tsx`,<br> `lib/exactMatch.ts`,<br> `lib/networkEdits.ts`,<br> `api/ai/classify`,<br> `lib/aiFlows.ts`     |
+| **Reminder**      | Flags any upcoming todos and exports calendar files.     | `components/PersonReminders.tsx`,<br> `components/RemindersPanel.tsx`,<br> `components/WeeklyReview.tsx`     |
+| **SMS/Texting Queries**     | Lets clients use the ConnectWork agent on mobile devices.     | `apps/server/src/photon`,<br> `lib/relayClient.ts`     |
+| **Calendar & Task Arrangement**      | Reads upcoming todos and organizes calendar.     | `lib/googleCalendar.ts`,<br> `lib/meetings.ts`,<br> `api/ai/meeting-brief`     |
 
 
 ## System Requirements
@@ -46,7 +56,8 @@ The server is only responsible for holding the APIs and sending AI requests.
 - A Photon 2 Project must be created
     - Requires a secret RELAY_TOKEN
 
-For more information on how to configure these settings, refer to the [Developer Task Documentation]() <!-- ADD LINK -->
+All configuration fields exist in `.env`.\
+For more information on how to configure these settings, refer to the [Developer Task Documentation](DevTask.md)
 
 <br>
 
@@ -75,10 +86,12 @@ User approved changes: Read-only answers are shown immediately to the user. Anyt
 
 
 ## Photon 2 Pipeline
-INSERT DESCRIPTION HERE <!-- TODO-->
+The Photon 2 pipeline lets users text ConnectWork from their mobile device. Because all the user’s data lives inside the browser, there needs to be communication between the ConnectWork browser tab, the server, and the user’s mobile device.\
+The pipeline solves this by making the user's open ConnectWork tab do the work. Photon delivers each text to the server. The server uses Gemini to work out what the text is asking, and passes the request to the open tab. The tab answers from its local data and sends the reply back through the server to the user's phone. 
 
-1. **Photon delivers the text:** Photon 2 connects to the server to a managed iMessaged line. ‘photon/agent.ts’ starts only when Photon credentials are set. 
-2. **Only allowed senders receive replies:** The sender of the text message must be listed in ‘AGENT_ALLOWED_SENDERS’. Phone numbers that are not included in this list receive no reply at all. 
+
+1. **Photon delivers the text:** Photon 2 connects to the server to a managed iMessaged line. `photon/agent.ts` starts only when Photon credentials are set. 
+2. **Only allowed senders receive replies:** The sender of the text message must be listed in `AGENT_ALLOWED_SENDERS`. Phone numbers that are not included in this list receive no reply at all. 
 3. **Gemini interprets the text:** `photon/intent.ts’`asks Gemini to sort the text into one of these intents:
 
 | Intent      | Example     |
