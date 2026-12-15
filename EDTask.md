@@ -80,7 +80,7 @@ This section describes to steps on how to use the ConnectWork Agent to learn abo
 
 ### Making Changes With the ConnectWork Agent
 This section describes to steps on how to use the ConnectWork Agent to make changes to your network.
-1. Navigate to the search bar at the top of the menu.\
+1. Navigate to the search bar at the top of the menu.
 2. Type your request in plain English and press <kbd>**Enter**</kbd>. For example:
     - *Move Luke to close*
     - *Delete Emily*

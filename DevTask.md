@@ -17,11 +17,12 @@ Setup must be complete in order to complete all other sections
 4. Validate that you have the correct version of pnpm by running `pnpm --version`. The output should start with `‘10’`.
 5. Clone the repository: git clone https://github.com/trafwel/ConnectWork.git connectwork. 
 6. Navigate into it with `cd connectwork`.\
-*All later commands should be run from the connectwork root directory.*
+***All later commands should be run from the connectwork root directory.***
 7. Install dependencies: `pnpm install`\
 This installs all the necessary packages: TypeScript, Vite, Vitest, ESLint.
 8. Create your .env file: `cp .env.example .env`.\
-.env holds your local settings, API keys, and other secrets. **Git ignores .env, so never commit or paste its contents anywhere.**
+.env holds your local settings, API keys, and other secrets.\
+**<span style="color: red;">Git ignores .env. Never commit or distribute its contents anywhere. </span>**
 9. *(Optional)* If you modified the demo files in `/demo`, run `pnpm seed` to rebuild it.
 
 

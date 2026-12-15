@@ -12,15 +12,16 @@ Whether you're networking for a new job, just trying to more easily get in touch
     What is ConnectWork, its key features, and is it right for me.
   * [Task Documentation](EDTask.md)\
     Step-by-step instructions on using ConnectWork's main features and navigating its UI.
+  * [Refence Documentation](EDReference.md)\
+    FAQ and Glossary.
 
 # Developer Documentation
   * [Conceptual Overview](DevConceptual.md)\
     ConnectWork's design goals, system requirements, and how its core features work.
   * [Task Documentation](DevTask.md)\
     Step-by-step instructions on setting up ConnectWork for developement.
-
-# Reference Documentation
-
+  * [Reference Documentation](DevReference.md)\
+    Troubleshooting, Environment Variables, and Glossary.
 
 --- 
 
