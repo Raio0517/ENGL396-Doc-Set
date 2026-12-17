@@ -3,6 +3,7 @@
 <br>
 
 ## Table of Contents
+- [**Navigating the Interface**](#Navigating-the-Interface)
 - [**Managing Profiles**](#Managing-Profiles)
     - [Adding a Person's Profile](#adding-a-persons-profile)
     - [Editing a Person's Profile](#Editing-a-Persons-Profile)
@@ -15,6 +16,23 @@
     - [Finding Hidden Connections](#Finding-Hidden-Connections)
     - [Run Your Weekly Review](#Run-Your-Weekly-Review)
 
+
+## Navigating-the-Interface
+<img src="main-screen.png" alt="The ConnectWork main screen, with 11 numbered labels: search bar, Review my week, Tools, Settings, meetings, filters, views, map, color key, Reset view and Edit map." width="150%">
+
+1. **Search bar:** Type a question about your network, such as *"Who do I know at Microsoft?"*, and press **<span style="color: #0284C7">Enter</span>**. You can also ask for changes, such as *"Connect Abbey and John"*.
+2. **Review my week:** Click to get a short plan of who to contact this week. You approve each action before anything happens.
+3. **Tools:** Open this menu to find hidden links, add people with Snap, import contacts or add a person.
+4. **Settings:** Click the gear to change how ConnectWork looks, back up your data or set up texting.
+5. **Meetings:** See today's and tomorrow's meetings. Click one to prepare for it.
+6. **Filters:** Click a group, **<span style="color: #0284C7">Due</span>** or **<span style="color: #0284C7">Drifting</span>** to make those people stand out. Click **<span style="color: #0284C7">All</span>** to show everyone again.
+7. **Views:** Switch between the **<span style="color: #0284C7">Map</span>**, your **<span style="color: #0284C7">Groups</span>**, a **<span style="color: #0284C7">List</span>** of everyone and a **<span style="color: #0284C7">Month</span>** calendar of reminders and meetings.
+8. **Map:** You're at the center, with your closest people nearest to you. Click someone to open their person card, scroll to zoom, or drag the background to move around.
+9. **Color key:** Check which color stands for which group.
+10. **Reset view:** Click to return the map to its normal size and position. This button appears only after you zoom or move the map.
+11. **Edit map:** Click to move people by dragging them, or choose **<span style="color: #0284C7">Connect</span>** to link two people. Click **<span style="color: #0284C7">Done editing</span>** when you finish.
+
+
 ## Managing Profiles
 
 ### Adding a Person's Profile
@@ -23,15 +41,26 @@
 
 
 ### Editing a Person's Profile
-1. To edit a person’s information, click their bubble on the Network Map. This will pull up a sidebar where you can freely edit their information.\
-**(TODO: Several supplemental images annotating the sidebar)**
+Click a person's bubble on your Network Map will pull up a sidebar where you can freely edit their information.\
+![The person card for Maya Varga, with 12 numbered labels: name, photo, ring, tag, contact details, more tags, last contact, notes, message, reminders, connected to, and delete person.](person-card.png)
+1. **Name:** Click the name to change it, then press **<span style="color: #0284C7">Enter</span>**. Click **<span style="color: #0284C7">X</span>** to close the card.
+2. **Photo:** Click **<span style="color: #0284C7">Change photo</span>** to choose a new picture, or **<span style="color: #0284C7">Remove</span>** to delete it.
+3. **Ring**: Choose how close this person is to you. They move to that ring on your map.
+4. **Tag:** Choose the main group this person belongs to. It sets their color on the map.
+5. **Contact details:** Click a field and type to add or change it. Press **<span style="color: #0284C7">Enter</span>** or click elsewhere to save.
+6. **More tags:** Type in **<span style="color: #0284C7">Add tag</span>** and press **<span style="color: #0284C7">Enter</span>** to add another tag. Click **<span style="color: #0284C7">X</span>** on a tag to remove it.
+7. **Last contact:** Click **<span style="color: #0284C7">Log contact</span>** today after you've been in touch. This stops the person drifting.
+8. **Notes:** Write down how you met or what you talked about. Click outside the box to save.
+9. **Message:** Click **<span style="color: #0284C7">Draft a message</span>** to have the ConnectWork Agent write one for you to edit and copy. ConnectWork never sends it for you.
+10. **Reminders:** Pick a date, type what to follow up on, and click **<span style="color: #0284C7">Add</span>**. Tick the checkbox when it's done, or use the icons to add it to your calendar or delete it.
+11. **Connected to:** Click **<span style="color: #0284C7">Add connection</span>** to link someone this person knows. Click **<span style="color: #0284C7">Remove</span>** to unlink them.
+12. **Delete person:** Click to delete this person, then confirm. To bring them back, click **<span style="color: #0284C7">Undo</span>** in the notice that appears.
 
 
 ### Importing Social Media Profile Data
 1. Download a csv file of your connections from LinkedIn.\
 If you are unfamiliar with downloading your connections from LinkedIn, [follow these steps](https://www.linkedin.com/help/linkedin/answer/a566336/export-connections-from-linkedin).\
 Alternatively, you may also create your own connections by creating a csv file with a column of names. 
-**(TODO: GIVE CSV INSTRUCTIONS)**
 2. To import it, click the **<span style="color: #0284C7">Tools</span>** menu in the top right hand corner then click **<span style="color: #0284C7">Import</span>**.
 3. Drop your csv file into the import region and click the **<span style="color: #0284C7">Import</span>** button. 
 The data from your csv file should now be reflected in your Network Map. 
